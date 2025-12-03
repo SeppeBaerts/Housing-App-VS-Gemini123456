@@ -1,0 +1,19 @@
+{
+  "mcpServers": {
+    "sqlite": {
+      "command": "uvx",
+      "args": ["mcp-server-sqlite", "--db-path", "./real_estate_data.db"],
+      "description": "Provides access to a local SQLite database for storing housing data, user matches, and chat logs."
+    },
+    "fetch": {
+      "command": "uvx",
+      "args": ["mcp-server-fetch"],
+      "description": "Allows fetching real-world housing market data or images from public APIs to populate the application."
+    },
+    "filesystem": {
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-filesystem", "./src"],
+      "description": "Access to write the React components and hooks directly to the project folder."
+    }
+  }
+}
